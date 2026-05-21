@@ -1,0 +1,29 @@
+# Git dan riwayat versi
+.git
+.gitignore
+
+# File environment (keamanan)
+.env
+*.env
+
+# Folder konfigurasi Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# File Binary hasil build lokal (ini yang paling bikin bengkak)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+
+# File hasil test dan coverage
+*.test
+*.out
+coverage.txt
+
+# (Opsional) Folder vendor
+vendor/

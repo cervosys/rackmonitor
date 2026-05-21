@@ -1,0 +1,23 @@
+# Binary
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+racktempmonitor
+
+# Environment
+.env
+
+# Firebase service account — NEVER commit this
+*-adminsdk-*.json
+*.json.key
+
+# SQLite (no longer used, but just in case)
+*.db
+*.db-shm
+*.db-wal
+
+# Go test cache
+*.test
+*.out

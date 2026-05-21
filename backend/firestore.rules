@@ -1,0 +1,10 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Backend uses Admin SDK which bypasses all security rules.
+    // Deny all direct client access for security.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
